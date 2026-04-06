@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabControl - Portal de Análises Clínicas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>Lab<span>Control</span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#exames">Meus Exames</a></li>
+                <li><a href="#agendamento">Agendar Coleta</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <article>
+                <h2>Bem-vindo ao seu Painel de Saúde</h2>
+                <p>O LabControl oferece tecnologia de última geração para diagnósticos precisos. Nosso compromisso é com a sua saúde e agilidade na entrega de resultados.</p>
+                
+                <div class="moldura-imagem">
+                    <img src="laboratorio.jpg" alt="Profissional de laboratório analisando amostras com microscópio">
+                </div>
+            </article>
+        </section>
+
+        <section id="exames">
+            <h2>Últimos Resultados Disponíveis</h2>
+            <p>Confira abaixo o status dos seus procedimentos recentes:</p>
+            <div class="lista-exames">
+                <ul>
+                    <li>
+                        <div>
+                            <strong>Hemograma Completo</strong>
+                            <small>Data: 02/04/2026</small>
+                        </div>
+                        <span class="status status-liberado">Liberado</span>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>Glicemia de Jejum</strong>
+                            <small>Data: 04/04/2026</small>
+                        </div>
+                        <span class="status status-analise">Em análise</span>
+                    </li>
+                    <li>
+                        <div>
+                            <strong>Colesterol Total e Frações</strong>
+                            <small>Data: 02/04/2026</small>
+                        </div>
+                        <span class="status status-liberado">Liberado</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="agendamento">
+            <h2>Agendar Nova Coleta</h2>
+            <p>Selecione a unidade mais próxima e a data de sua preferência.</p>
+            
+            <form action="#">
+                <div class="campo-grupo">
+                    <label for="nome">Nome Completo do Paciente:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Ex: João Silva Santos" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="data">Data Desejada:</label>
+                    <input type="date" id="data" name="data" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="unidade">Unidade Laboratorial:</label>
+                    <select id="unidade" name="unidade" required>
+                        <option value="">Selecione uma unidade...</option>
+                        <option value="centro">Unidade Centro (Rua Principal, 123)</option>
+                        <option value="norte">Unidade Norte (Av. Saúde, 450)</option>
+                        <option value="sul">Unidade Sul (Shopping Medical)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-enviar">Confirmar Agendamento</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 LabControl Análises Clínicas. Responsável Técnico: Dr. Exemplo CRF 12345.</p>
+        <p>Desenvolvido para fins acadêmicos - Fase 1.</p>
+    </footer>
+
+</body>
+</html>
